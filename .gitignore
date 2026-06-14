@@ -1,0 +1,26 @@
+# Big Data datasets (ignore large files)
+*.csv
+*.csv.gz
+*.parquet/
+*.parquet
+
+# Specific directories
+data/yellow_tripdata_2021-01.csv
+
+# Jupyter Notebooks and checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
